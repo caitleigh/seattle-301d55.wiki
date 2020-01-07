@@ -5,4 +5,4 @@
 * Doesn't do anything you cannot achieve with JavaScript
 *Uses simple selectors
 *Allows you to do common tasks with less code 
-*Cross-browswer compatibility so you do not need to include backup code 
+*Cross-browser compatibility so you do not need to include backup code 
