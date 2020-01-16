@@ -39,3 +39,7 @@ SELECT column, another_column, …
 FROM mytable
 WHERE condition(s)
 ORDER BY column ASC/DESC
+
+FROM LECTURE 
+https://docs.google.com/presentation/d/1BgQ3lzkMI-HqNnlNPjy4E3NeMYnl5qwqrqoWtu6AJCU/edit#slide=id.g63707e3fc7_0_16
+
