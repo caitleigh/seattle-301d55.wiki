@@ -33,3 +33,6 @@ Occurs when you try to use incompatible types such as number, string, etc
 
 ## Debugging
 Easiest form of debugging is console logging the variables you want to check. 
+
+
+Notes from class 
