@@ -1,6 +1,6 @@
 [Link to reading](https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_and_retrieving_form_data)
 
-##Client side - sending the the data
+## Client side - sending the the data
 * The form element defines how the data will be sent. 
 * The action attribute defines **where** the data will be sent. 
 _example:
