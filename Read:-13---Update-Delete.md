@@ -3,7 +3,8 @@
 ##Client side - sending the the data
 * The form element defines how the data will be sent. 
 * The action attribute defines **where** the data will be sent. 
-_example: <form action="https://example.com>_ -- this will be sent to an absolute url 
+_example:
+ `<form action="https://example.com">`_ -- this will be sent to an absolute url 
 
 The server then responds, generally handling the data and loading the url that is defined by the action attribute, which causes a new page to load or refresh the existing page depending on the action attribute.   
 
@@ -24,15 +25,16 @@ To send files you much take 3 extra steps
 2. set the value of enctype to multipart/form-data 
 3. include one or more <input type='file'> controls 
 _Example_
-<form method="post" action="https://www.foo.com" enctype="multipart/form-data">
-  <div>
-    <label for="file">Choose a file</label>
-    <input type="file" id="file" name="myFile">
-  </div>
-  <div>
-    <button>Send the file</button>
-  </div>
-</form>
+
+`<form method="post" action="https://www.foo.com" enctype="multipart/form-data">`
+  `<div>`
+    `<label for="file">Choose a file</label>`
+    `<input type="file" id="file" name="myFile">`
+  `</div>`
+  `<div>`
+    `<button>Send the file</button>`
+  `</div>`
+`</form>`
 
 ## Security issues 
 HTML forms are by far the most common places where attacks can occur due to how the server handles data. 
