@@ -62,6 +62,15 @@ function updateTask(request, response) {
            .catch(err => handleError(err, response));
 } 
 
+METHOD OVERRIDE 
+Is a library -- add to server.js by const = methodOverride = require('method-override'); npm i -S method-override
+
+add middleware
+app.use(methodOverride('_method')); 
+
+In the form you will add after the %> ?_method=PUT" on action=
+
+[class example ](https://github.com/codefellows/seattle-301d55/blob/master/class-13/demo/todo-app/server.js)
 
 
 
