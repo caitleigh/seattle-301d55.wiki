@@ -44,4 +44,25 @@ HTML forms are by far the most common places where attacks can occur due to how 
 * Sandbox uploaded files - store them on a different server and allow access through a different subdomain or entirely different domain. 
 
 
+CLASS NOTES: 
+
+updating a tasks: app.put('/update/:task_id', updateTask) ((((using params))))) ----> app.put('/route/param', callback function);
+
+function updateTask(request, response) {
+///collect info from the form
+         let {data items (aka title, description, etc} = request.body
+///update the database
+         using SQL 
+         let SQL ='UPDATE tablename SET properties=$1,to=$2,be=$3,updated=$4,seperated=$5,by=$6,commas=$7;';
+         let safeValues = [properties, we, are, updating];
+
+///redirect to detail page with updated info
+         client.query(SQL, safeValues)
+           .then( response.redirect(`/tasks/${request.params.task_id}`))
+           .catch(err => handleError(err, response));
+} 
+
+
+
+
 
