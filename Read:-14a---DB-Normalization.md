@@ -24,3 +24,8 @@ Problems with duplicate info:
 
 * **Third Normal Form** – the table is in second normal form and all of its columns are not transitively dependent on the primary key
 
+
+NOTES FROM CLASS: 
+
+
+
